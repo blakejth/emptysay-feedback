@@ -1,0 +1,26 @@
+name: Bug report
+description: Something in EmptySay isn't working right.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve EmptySay. This tracker is public, so please don't paste server addresses, API keys or private page content."
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open a page\n2. Right-click, EmptySay, Read aloud\n3. ..."
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Filled in automatically when you report from the extension.
+      render: text
